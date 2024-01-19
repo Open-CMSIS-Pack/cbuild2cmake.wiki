@@ -27,10 +27,31 @@ Upon analyzing the test cases, a central observation emerges:
 ||AccessSequence Project with unknown BoardName|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||--update (Fixed versions)|• Successful operation <br> • Correct generation of the CMakeLists.txt file | | NA |
 ||Branch protection|• Successful operation <br> • Correct generation of the CMakeLists.txt file with branch protection | | Integration test|
+||GPDSC Bundle|• Successful operation <br> • Correct generation of the CMakeLists.txt file | | NA |
+||GPDSC Bundle with components|• Successful operation <br> • Correct generation of the CMakeLists.txt file| | NA |
+||projects with duplicated source filenames under different directories|• Successful operation <br> • Correct generation of the CMakeLists.txt file with correct file mapping | | Integration test|
+|Arguments validation| Invalid arguments | • Error | | Unit test |
+||Projects having different Translation controls|• Successful operation <br> • Correct generation of the CMakeLists.txt file with translation controls correctly mapped| | Integration test|
+||--outdir|• Generation of clog file under the defined path | | NA |
+||Multilevel --outdir, --intdir|• Generation of clog file under the defined outdir path <br>• Generation of CMakeLists file under the defined intdir path | | NA |
+||Absolute path support --outdir, --intdir|• Generation of clog file under the defined outdir path <br>• Generation of CMakeLists file under the defined intdir path | | NA |
+||Relative path support --outdir, --intdir|• Generation of clog file under the defined outdir path <br>• Generation of CMakeLists file under the defined intdir path | | NA |
+||No arg test, -V, --version, -h, --help, Multiple commands, Missing target arg, Invalid argument|• Error | | Unit test |
+| Commands validation| packlist | • Successful operation <br> • Correct generation of the .cpinstall and .cpinstall.json | | NA |
+||packlist without CMSIS_PACK_ROOT|• Successful operation <br> • Correct generation of the .cpinstall and .cpinstall.json | | NA |
+||packlist command with invalid pack repo ( no CMSIS_PACK_ROOT)|• Successful operation <br> • Correct generation of the .cpinstall and .cpinstall.json | | NA |
+||packlist with --intdir |• Successful operation <br> • Correct generation of the .cpinstall and .cpinstall.json under specified path | | NA |
+||layer "extract"|• Successful operation <br> • Correct generation of the .clayer files and validate for completeness | | NA |
+||layer "compose"|• Successful operation <br> • Correct generation of the project under the expected file tree | | NA |
+||layer "add"|• Successful operation <br> • Correct generation of the project with an added layer under the expected file tree| | NA |
+||layer "remove"|• Successful operation <br> • Correct generation of the project with layer removed under the expected file tree | | NA |
+||Aux commands: mkdir, rmdir, touch|• Successful operation | | NA (update cbuild to use cmake to do these oprations)|
+||multiple commands|• Error | | Unit test |
+||Each supported command should have an individual help|• Successful operation | | Unit test|
+|Misc|Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
-| Others | [10-2020-q4-major](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) |
