@@ -19,10 +19,15 @@ Upon analyzing the test cases, a central observation emerges:
 
 # Test Analysis
 
-| Test Objective | Scenario | Expectations | comments | cbuild2cmake |
+| Test Objective | Scenario | Expectations | comments | Migration to cbuild2cmake |
 | :------------- | :------- | :----------- | :------- | :----------- |
 | CMakelists.txt Generation/validation | AccessSequence | • Successful operation <br> • Correct generation of the CMakeLists.txt file<br> • AccSeq is resolved | Acc Seq like $BPack, $DPack, $BName, $DName etc needed to be implemented in csolution | $packroot Access Sequence should be impelemted in  cbuild2cmake and respective integration test is needed |
 ||AccessSequence Project with missing BoardName|• Successful operation <br> • Correct generation of the CMakeLists.txt file<br> • AccSeq is resolved | | NA |
+||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
+||AccessSequence Project with unknown BoardName|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
+||--update (Fixed versions)|• Successful operation <br> • Correct generation of the CMakeLists.txt file | | NA |
+||Branch protection|• Successful operation <br> • Correct generation of the CMakeLists.txt file with branch protection | | Integration test|
+||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
