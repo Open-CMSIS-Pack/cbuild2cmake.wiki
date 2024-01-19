@@ -52,6 +52,3 @@ Upon analyzing the test cases, a central observation emerges:
 ||cpackget tests| | | • cmsis-toolbox would be a better place to validate cpackget |
 ||debian package| | | NA |
 ||Installer tests| | | NA |
-
-||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
-||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
