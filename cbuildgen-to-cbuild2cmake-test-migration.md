@@ -48,10 +48,10 @@ Upon analyzing the test cases, a central observation emerges:
 ||Aux commands: mkdir, rmdir, touch|• Successful operation | | NA (update cbuild to use cmake to do these oprations)|
 ||multiple commands|• Error | | Unit test |
 ||Each supported command should have an individual help|• Successful operation | | Unit test|
-|Misc|Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
-||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
-||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
-||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
-||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
+|Misc|Emaples project: <br> • AC6 <br> • GCC <br> • IAR <br> • MultiTargetAC6 <br> • MultiTargetGCC <br> • MultiTargetIAR <br> | • Successful CMakelist generation and build | | • An integration test (Not toolchain specific) for the generation/validation of the CMakelist <br> • Integration test would be good for all Multitarget test (Since different target bring different translation controls). • cmsis-toolbox would be a better place to validate the successful build.|
+||cpackget tests| | | • cmsis-toolbox would be a better place to validate cpackget |
+||debian package| | | NA |
+||Installer tests| | | NA |
+
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
 ||Invalid AccessSequence|• Error <br> • No CMakeLists.txt file generation <br> | | NA |
