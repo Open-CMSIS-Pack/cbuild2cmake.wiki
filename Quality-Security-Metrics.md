@@ -1,6 +1,6 @@
 The Quality Metrics for cbuild2cmake table provides a comprehensive overview of key performance indicators related to the quality and security of the cbuild project. This table is intended to facilitate ongoing monitoring and evaluation of the project’s health by tracking essential metrics on a monthly basis.
 
-**Last Reviewed On:** _Nov-2024_
+**Last Reviewed On:** _Oct-2025_
 
 **Purpose of the Metrics:**
 * **Code Coverage (%):** Measures the percentage of code that is tested by automated tests. A higher coverage percentage indicates better test coverage and potentially fewer bugs.
@@ -20,11 +20,11 @@ The Quality Metrics for cbuild2cmake table provides a comprehensive overview of 
 
 | Metric                         | Month          | Value       | Notes/Comments                           |
 |--------------------------------|----------------|-------------|------------------------------------------|
-| **Code Coverage (%)**          | Nov-2024       | [88%](https://codeclimate.com/github/Open-CMSIS-Pack/cbuild2cmake/trends/test_coverage_total) | Code coverage level at this month. |
-| **Blocker Issues Raised**      | Nov-2024       | 0           | Blockers reported this month.            |
-| **Blocker Issues Closed**      | Nov-2024       | 0           | Blockers resolved this month.            |
-| **Regression Issues Raised**   | Nov-2024       | 0           | New regressions reported this month.     |
-| **Regression Issues Closed**   | Nov-2024       | 0           | Regressions resolved this month.         |
-| **Security Score**             | Nov-2024       | [7.7/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/cbuild2cmake) | Security assessment rating. |
-| **Severe Open Vulnerabilities**| Nov-2024       | [0](https://github.com/Open-CMSIS-Pack/cbuild2cmake/security) | Total critical vulnerabilities remaining.|
+| **Code Coverage (%)**          | Oct-2025       | [89%](https://codeclimate.com/github/Open-CMSIS-Pack/cbuild2cmake/trends/test_coverage_total) | Code coverage level at this month. |
+| **Blocker Issues Raised**      | Oct-2025       | 0           | Blockers reported this month.            |
+| **Blocker Issues Closed**      | Oct-2025       | 0           | Blockers resolved this month.            |
+| **Regression Issues Raised**   | Oct-2025       | 0           | New regressions reported this month.     |
+| **Regression Issues Closed**   | Oct-2025       | 0           | Regressions resolved this month.         |
+| **Security Score**             | Oct-2025       | [7.2/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/cbuild2cmake) | Security assessment rating. |
+| **Severe Open Vulnerabilities**| Oct-2025       | [0](https://github.com/Open-CMSIS-Pack/cbuild2cmake/security) | Total critical vulnerabilities remaining.|
 
